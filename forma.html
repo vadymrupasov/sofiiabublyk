@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Priezvisko Meno: Formulár</title>
+</head>
+<body>
+    <form action="#" method="post">
+        <table border="1" cellpadding="10">
+            <tr>
+                <td>Meno</td>
+                <td><input type="text" name="meno" value=""></td>
+                <td>Heslo</td>
+                <td><input type="password" name="heslo" value=""></td>
+            </tr>
+            <tr>
+                <td>Odbor</td>
+                <td colspan="3">
+                    <input type="radio" name="odbor" value="TIS" checked> TIS
+                    <input type="radio" name="odbor" value="ELE"> ELE
+                </td>
+            </tr>
+            <tr>
+                <td>Voliteľné predmety</td>
+                <td colspan="3">
+                    <input type="checkbox" name="predmety" value="INS" checked> INS
+                    <input type="checkbox" name="predmety" value="CVM"> CVM
+                    <input type="checkbox" name="predmety" value="CUJ" checked> CUJ
+                    <input type="checkbox" name="predmety" value="PRA"> PRA
+                </td>
+            </tr>
+            <tr>
+                <td>Pripomienky</td>
+                <td colspan="3">
+                    <textarea name="pripomienky" rows="3" cols="30"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td> Trieda </td>
+                <td colspan="3">
+                    <select name="trieda">
+                        <optgroup label="Prvý ročník">
+                            <option value="1A">1.A</option>
+                            <option value="1B">1.B</option>
+                            <option value="1C">1.C</option>
+                            <option value="1D">1.D</option>
+                        </optgroup>
+                        <optgroup label="Druhý ročník">
+                            <option value="2A">2.A</option>
+                            <option value="2B">2.B</option>
+                            <option value="2C">2.C</option>
+                            <option value="2D">2.D</option>
+                        </optgroup>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2"><button type="reset">Vymazať</button></td>
+                <td colspan="2"><button type="submit">Odoslať</button></td>
+                <a href="index.html" class="back-button">Späť na hlavnú stránku</a>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
